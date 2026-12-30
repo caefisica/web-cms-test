@@ -95,3 +95,5 @@ página de Sci-Hub y te cargará el documento. Puedes usar `Ctrl+S` para guardar
 el documento de forma local.
 
 {{< img-simple src="4.png" alt="Captura de pantalla al buscar el término DOI en el navegador" class="mx-auto block shadow-lg my-12" >}}
+
+Si no encuentras un artículo, escribe a la biblioteca de tu facultad.
