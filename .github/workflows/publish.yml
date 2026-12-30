@@ -11,6 +11,7 @@ concurrency:
 
 permissions:
   contents: read
+  id-token: write
 
 jobs:
   publish:
@@ -27,4 +28,13 @@ jobs:
 
       - uses: jdx/mise-action@409a78585f16b1cb5a75497118d8054c35839b01 # v5.6.2
 
-      - run: bun run deploy
+      - run: bun run build
+
+      - uses: caefisica/cms-for-hugo/actions/publish@master
+        if: ${{ !cancelled() }}
+        with:
+          cms: https://cms-for-hugo-test.caefisica.workers.dev
+          status: ${{ job.status }}
+          deploy: bun run publish:cloudflare
+          url: https://web-cms-test.caefisica.workers.dev/
+          cloudflare-api-token: ${{ secrets.CLOUDFLARE_API_TOKEN }}
