@@ -70,5 +70,3 @@ weight: 30
 6. **¿Cuánto es la nota mínima para aprobar un curso?**
 
    La nota mínima es 10,5.
-
-ensayo de autoría
