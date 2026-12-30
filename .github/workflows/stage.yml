@@ -27,7 +27,7 @@ jobs:
       # The test copy follows the CMS. A live site pins a commit here.
       - uses: caefisica/cms-for-hugo/actions/stage@master
         with:
-          cms: https://cms-for-hugo.caefisica.workers.dev
+          cms: https://cms-for-hugo-test.caefisica.workers.dev
           stage: ${{ github.event.client_payload.stage }}
           build: bun run build
           cloudflare-api-token: ${{ secrets.CLOUDFLARE_API_TOKEN }}
