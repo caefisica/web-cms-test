@@ -25,7 +25,7 @@ weight: 30
    máxima son 26.
 
 2. **¿Qué es un crédito académico?**
-
+ (ensayo)
    El crédito académico es una medida del tiempo formativo exigido a los
    estudiantes para lograr aprendizajes teóricos y prácticos. Para los estudios
    presenciales se define un crédito académico como equivalente a un mínimo de
