@@ -1,6 +1,0 @@
----
-title: "Prueba de publicación"
-date: 2026-12-29T00:00:00-05:00
----
-
-{{< no-existe >}}
