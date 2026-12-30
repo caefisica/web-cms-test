@@ -36,5 +36,3 @@ escribir el informe.
   el manual completo para hacer diapositivas, en inglés.
 - [Temas de Beamer](https://www.cpt.univ-mrs.fr/~masson/latex/Beamer-appearance-cheat-sheet.pdf):
   una hoja para elegir el diseño de tus diapositivas.
-
-Cambio zafirotest en herramientas.
