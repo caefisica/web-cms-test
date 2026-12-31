@@ -26,8 +26,8 @@
 <meta property="og:description" content="{{ $description }}" />
 <meta property="og:url" content="{{ .Permalink }}" />
 <meta property="og:image" content="{{ $image }}" />
-<meta property="og:image:width" content="1280" />
-<meta property="og:image:height" content="640" />
+<meta property="og:image:width" content="2000" />
+<meta property="og:image:height" content="1000" />
 <meta property="og:image:alt" content="{{ $title }}" />
 {{- range first 6 (.Params.images | default slice) }}
 	<meta property="og:image" content="{{ . | absURL }}" />
