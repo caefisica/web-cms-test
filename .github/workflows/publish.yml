@@ -33,7 +33,7 @@ jobs:
       - uses: caefisica/cms-for-hugo/actions/publish@master
         if: ${{ !cancelled() }}
         with:
-          cms: https://cms-for-hugo-test.caefisica.workers.dev
+          cms: https://cms.rising.sh
           status: ${{ job.status }}
           deploy: bun run publish:cloudflare
           url: https://web-cms-test.caefisica.workers.dev/
