@@ -30,7 +30,7 @@ jobs:
 
       - run: bun run build
 
-      - uses: caefisica/cms-for-hugo/actions/publish@master
+      - uses: risinghq/cms-for-hugo/actions/publish@master
         if: ${{ !cancelled() }}
         with:
           cms: https://cms.rising.sh

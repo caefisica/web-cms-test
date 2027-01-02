@@ -25,7 +25,7 @@ jobs:
           cache_save: false
 
       # The test copy follows the CMS. A live site pins a commit here.
-      - uses: caefisica/cms-for-hugo/actions/stage@master
+      - uses: risinghq/cms-for-hugo/actions/stage@master
         with:
           cms: https://cms.rising.sh
           stage: ${{ github.event.client_payload.stage }}
